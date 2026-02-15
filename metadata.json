@@ -1,0 +1,5 @@
+{
+  "name": "Persoona-Põhine Kirjutaja",
+  "description": "An intelligent content adapter that rewrites text for specific target audiences, ranging from elderly customers to tech enthusiasts, using Gemini AI.",
+  "requestFramePermissions": []
+}
